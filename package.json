@@ -1,0 +1,44 @@
+{
+  "name": "flight-video-maker",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prep": "node tools/prep.mjs",
+    "check": "node tools/check.mjs",
+    "preview": "node tools/preview.mjs",
+    "studio": "npm run prep && remotion studio",
+    "video": "npm run prep && remotion render Main out/flight-video.mp4",
+    "poster": "node tools/poster.mjs",
+    "typecheck": "npm run prep && tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "d3-geo": "3.1.2",
+    "esbuild": "0.28.2",
+    "flag-icons": "7.10.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "sharp": "0.35.6",
+    "three": "0.188.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.1",
+    "@types/react": "19.3.4",
+    "@types/three": "0.187.0",
+    "@types/topojson-client": "3.1.5",
+    "i18n-iso-countries": "7.14.0",
+    "typescript": "7.1.2",
+    "tz-lookup": "6.1.25"
+  }
+}

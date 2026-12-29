@@ -1,0 +1,22 @@
+{
+  "year": 2026,
+  "chapters": [
+    { "id": "ny", "title": "New York", "kicker": "Spring break" },
+    { "id": "japan", "title": "Tokyo & Seoul", "kicker": "Cherry blossoms, late" },
+    { "id": "south", "title": "Down under", "kicker": "The long way round" },
+    { "id": "home", "title": "Home again", "kicker": "One last weekend" }
+  ],
+  "legs": [
+    { "chapter": "ny", "date": "2026-03-06", "from": "LIS", "to": "JFK", "airline": "Sample Air", "flight": "SA 101", "dep": "11:05", "arr": "14:20" },
+    { "chapter": "ny", "date": "2026-03-13", "from": "JFK", "to": "LIS", "airline": "Sample Air", "flight": "SA 102", "dep": "21:30", "arr": "09:10" },
+    { "chapter": "japan", "date": "2026-05-02", "from": "LIS", "to": "FRA", "airline": "Sample Air", "flight": "SA 310", "dep": "07:00", "arr": "11:05" },
+    { "chapter": "japan", "date": "2026-05-02", "from": "FRA", "to": "HND", "airline": "Example Jet", "flight": "EJ 716", "dep": "13:40", "arr": "10:20" },
+    { "chapter": "japan", "date": "2026-05-11", "from": "HND", "to": "GMP", "airline": "Example Jet", "flight": "EJ 88", "dep": "15:45", "arr": "18:15" },
+    { "chapter": "south", "date": "2026-05-16", "from": "ICN", "to": "SYD", "airline": "Example Jet", "flight": "EJ 601", "dep": "18:45", "arr": "06:15" },
+    { "chapter": "south", "date": "2026-05-24", "from": "SYD", "to": "AKL", "airline": "Demo Wings", "flight": "DW 145", "dep": "09:00", "arr": "14:10" },
+    { "chapter": "south", "date": "2026-06-01", "from": "AKL", "to": "SFO", "airline": "Demo Wings", "flight": "DW 8", "dep": "19:45", "arr": "12:35" },
+    { "chapter": "south", "date": "2026-06-04", "from": "SFO", "to": "LIS", "airline": "Sample Air", "flight": "SA 238", "dep": "16:10", "arr": "11:15" },
+    { "chapter": "home", "date": "2026-10-09", "from": "LIS", "to": "OPO", "airline": "Sample Air", "flight": "SA 1920", "dep": "08:00", "arr": "08:55" },
+    { "chapter": "home", "date": "2026-10-11", "from": "OPO", "to": "LIS", "airline": "Sample Air", "flight": "SA 1935", "dep": "20:00", "arr": "20:55" }
+  ]
+}

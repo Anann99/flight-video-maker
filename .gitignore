@@ -1,0 +1,15 @@
+node_modules/
+out/
+public/
+src/generated/
+.DS_Store
+.env*
+
+# your own travel data never gets committed
+/trip.json
+/trip*.json
+/tickets/*
+!/tickets/README.md
+*.pkpass
+*.eml
+.claude/settings.local.json
